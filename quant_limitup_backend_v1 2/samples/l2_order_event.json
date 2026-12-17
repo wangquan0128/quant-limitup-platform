@@ -1,0 +1,9 @@
+{
+  "symbol": "600000.SH",
+  "event_type": "order",
+  "side": "buy",
+  "price": 10.82,
+  "quantity": 50000,
+  "order_id": "DEMO-BUY-0001",
+  "timestamp": "2026-12-16T09:30:01+08:00"
+}
